@@ -79,9 +79,9 @@ Each of these was made, shown to a real person and rejected.
 
 ## Tone
 
-Take the tone from the brief. It changes the words and the pacing. It does not change the rules about truth and privacy.
+There is no default tone. Take it from the brief and from how the person writes: their captions, their jokes, how they talk to you. Ask if you cannot tell. The tone changes the words and the pacing. It does not change the rules about truth and privacy.
 
-- **Understated.** The usual default. Plain statement, warmth from the choice of detail.
+- **Understated.** Plain statement, warmth from the choice of detail.
 - **Playful.** The humour comes from a true, specific detail placed without comment.
 - **Dry.** Shorter lines, flat statement.
 - **Sentimental.** When they ask. Use their own words where you can.

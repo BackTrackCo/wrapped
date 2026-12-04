@@ -34,22 +34,13 @@ Install Tenjin from tenjin.sh
 In your agent, say:
 
 ```text
-Make my 2026 Wrapped. Surprise me. My X is @yourhandle and my Instagram is @yourhandle.
+Make my 2026 Wrapped.
 ```
 
-There are three ways to work, and you can mix them:
+The agent walks you through it. It asks which accounts it can read (X, Instagram, TikTok, LinkedIn, Reddit, or none) and a few things about your year. Then it shows you story ideas, sample looks and music to choose from.
 
-- **Surprise me.** The agent picks the story, the look and the sound.
-- **Guided.** It shows you story ideas and sample looks, and you choose.
-- **Custom.** You bring the vision: a description, a moodboard, a favourite film or song.
-
-```text
-Make an Instagram Wrapped as a carousel. Walk me through the options.
-```
-
-```text
-Make a Wrapped of my year. Skip my accounts, I'll tell you about it. Make it feel like the images in ~/Desktop/moodboard.
-```
+- **Want less steering?** Say "surprise me" and it makes the choices.
+- **Already know what you want?** Describe it, or share a moodboard or a favourite song, and it builds that.
 
 ## What you get
 
@@ -63,11 +54,11 @@ Before it makes anything, the agent shows you the plan: every scene, the exact w
 
 ## Make it yours
 
-Say any of these in your prompt, or let the agent choose:
+Nothing is fixed: the story, look, motion and music are chosen for you. You can set any of these, or leave them to the agent:
 
 - **Scope:** your whole year, your online life, one platform or one project.
 - **Sources:** public accounts, files and photos you share, or only what you tell it.
-- **Look and mood:** describe it, share references or pick from samples.
+- **Look, mood and music:** describe them, share references or pick from samples.
 - **Output:** a film, cards, a carousel or a poster, and where you'll post it.
 - **In and out:** what must appear and what must not.
 

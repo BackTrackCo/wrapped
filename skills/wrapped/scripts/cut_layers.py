@@ -21,7 +21,7 @@ Options:
                       colour. Use the film's background so layers from different
                       sheets match each other.
   --manifest FILE     JSON file of {name: [width, height]} to create or update
-                      (the Remotion starter reads src/layers.json).
+                      (a film project can import it to place layers).
   --contact FILE      write a contact sheet to check the edges. Look at it.
 
 Needs: pillow, numpy, scipy.

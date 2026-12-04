@@ -4,7 +4,6 @@ One finished Wrapped, made with this workflow in December 2026: a 42-second illu
 
 - `film-preview.mp4`: the film at half size.
 - `cards.jpg`: the six cards side by side.
-- `source/`: the film's Remotion code, for reading.
 
 **This is an example, not a template.** The interests, the storyboard, the colours, the character, the lettering, the cut-out technique and the soundtrack belong to one person and one run. A new Wrapped starts from its own brief and may share nothing with this one. Read it for the level of finish, the reasoning and, most of all, the mistakes.
 
