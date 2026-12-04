@@ -20,6 +20,7 @@ Check once, before the first paid call, and tell the person in one line what is 
 
 - **Python 3.10 or newer** with `pillow`, `numpy` and `scipy` for the bundled scripts. If they are missing, make a virtual environment: `python3 -m venv wrapped/.venv && wrapped/.venv/bin/pip install -r <skill>/scripts/requirements.txt`, and run the scripts with that Python.
 - **Node.js 18 or newer,** only if you will use Remotion.
+- **Tenjin balance,** if you will use Tenjin. Run `tenjin status`. If the balance is below what you expect to spend, tell the person now, with the range, so they add funds once (`tenjin fund 5`) and the work is not stopped halfway.
 - **ffmpeg,** for cutting, trimming and the review script. If it is missing and you use Remotion, `npx remotion ffmpeg` and `npx remotion ffprobe` work from the film folder.
 
 `<skill>` is the folder that holds this skill's `SKILL.md`. Script paths such as `scripts/palette.py` are relative to it. In commands, `python` means the Python that has those packages.

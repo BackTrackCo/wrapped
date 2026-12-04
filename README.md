@@ -29,6 +29,12 @@ The skill uses [Tenjin](https://tenjin.sh) to read your public posts and make th
 Install Tenjin from tenjin.sh
 ```
 
+Then add a few dollars, so the agent isn't stopped halfway:
+
+```bash
+tenjin fund 5
+```
+
 ## Use
 
 In your agent, say:
