@@ -20,7 +20,7 @@ Use a smaller `--every` for a fast film. Open `wrapped/check/contact.jpg`. Revie
 
 ## 2. Technical check
 
-- **First frame.** Feeds show it as the cover. It must not be blank.
+- **First frame.** Feeds show it as the cover. It must not be blank, and it must work alone as a cover.
 - **Every scene** at its fullest moment and in the middle of each transition.
 - **Words.** Spelled as planned, in the chosen typeface (not a fallback), inside the safe area, readable on a phone, on screen long enough.
 - **Exact things.** Counts, sequences, dates and names are correct.
@@ -36,7 +36,7 @@ Use a smaller `--every` for a fast film. Open `wrapped/check/contact.jpg`. Revie
 Look at the contact sheet or the board before you reread your plan, so you see it as a stranger would. Then answer honestly:
 
 - **Stop.** Would someone stop scrolling for the first frame?
-- **Premise.** Would a stranger know what this piece is and how it works by the second scene? You know the context. They do not.
+- **Premise.** Read it as someone who has seen none of the source material. In the first few seconds, do they know what this is, whose year and which year? By the second scene, do they see how it works? Can they tell what the person made from what they attended or only like?
 - **Share.** Would this person want to post it, or only be polite about it?
 - **Personal.** Does it show something distinctive about them? Which frame could only be about this person? Could the whole piece be about anyone?
 - **Composition.** Is each frame good to look at by itself, or only correct?
@@ -58,6 +58,7 @@ Look for these in particular:
 | Meaningless statistics | A number that is there because it was available |
 | Unnecessary effects | An entrance, zoom or glow that the scene does not need. The same move in every scene |
 | Weak storytelling | Scenes in an order that could be shuffled. No change from start to end |
+| A montage, not a recap | Beautiful pictures, and a stranger cannot say what the year was about or why these moments are in |
 | Flattened person | Everything quiet and tasteful for someone who is loud, funny or colourful |
 | Invented memory | A generated picture where a real photograph exists, or one shown as a record |
 | Small or lost elements | Text too small for a phone, markers that look like interface, a weak last frame held too long |
@@ -79,11 +80,11 @@ Where it helps, split the work across agents: one develops the story, one propos
 
 Privacy applies to reviewers too. Agents inside this session can see the project. Send the person's material to another service or model only if they already use it for this or they agree.
 
-Without any other agent, do a cold read: leave the plan closed, look at the output at phone size, and write down what a stranger would say before you check it against what you intended.
+Without any other agent, do a cold read: leave the plan closed, look at the output at phone size, and write down what a stranger would say it is about before you check it against what you intended.
 
 ## 5. Act on it
 
-- **Find the level of the problem.** A weak or confusing scene can fail at five levels: the premise, what was selected, the composition, how the picture tells it, or the words. Fix it at the level where it fails. Another take of the same image does not repair a weak concept, and a new caption does not repair a confusing picture. A caption is the last fix to try, not the first. If the concept itself is the problem: in "surprise me" you change it, and in guided and custom work, where the person chose it, you tell them and they decide.
+- **Find the level of the problem.** A weak or confusing scene can fail at five levels: the premise, what was selected, the composition, how the picture tells it, or the words. Fix it at the level where it fails. Another take of the same image does not repair a weak concept, and a new caption does not repair a confusing picture. A caption is the last fix to try, not the first: look at the opening, the order, the composition and a few well-placed words before you add text to every scene. If the concept itself is the problem: in "surprise me" you change it, and in guided and custom work, where the person chose it, you tell them and they decide.
 - **Fix the weak scenes.** Retake the image, recompose, change the method, or cut the scene. A cut scene is often the best fix.
 - **Do not average opinions.** Take a note when it points at something real that you can now see yourself.
 - **The person's own choices stand.** Your judgment and a reviewer's help the person get what they asked for. They do not override a stated preference or remove something the person asked for. Report the note to the person and let them decide.

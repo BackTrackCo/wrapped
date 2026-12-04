@@ -30,7 +30,12 @@ A concept answers all of these. If it answers only the last two, it is a style.
 
 Do not force a metaphor. A plain concept, such as a photographic diary in the person's own captions, is right when it tells the year better.
 
-**The viewer must understand the premise.** They know nothing that you collected. The cover and the first moment must make the idea clear without help.
+**The viewer must understand the premise.** They have read none of the material that you collected. Plan for that in the concept:
+
+- The opening says what the piece is within the first few seconds. For a year in review, the year and the fact that it is one person's own recap must be apparent.
+- This needs no fixed "Wrapped" title. A title made for the concept, such as "My 2026 in colour" or the year with a phrase of their own, often does it better.
+- The first frame is a cover: good to look at and clear when it stands alone.
+- Differences that matter must be readable in the pictures, for example something the person made and an event they only went to.
 
 Different concepts tell the story in different ways. For a year of event decoration, travel, fashion, drawing and music, three real concepts could be:
 
@@ -94,6 +99,7 @@ The reviewer cuts the weak concepts, names the weakest moment in each one that s
 
 - it could be used unchanged for almost anyone, or it only illustrates the facts that were available;
 - a stranger would not get the premise from the cover and the first moment, or the story needs a paragraph of explanation;
+- it is a montage: good pictures in a row that do not add up to what this person's year was;
 - it differs from another concept only in rendering style;
 - it would look like stock photography, a dashboard, a motivational montage or an AI mock-up;
 - its cover would be weak on a phone, or its effects have no reason in the story;

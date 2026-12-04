@@ -18,3 +18,9 @@ Two runs with skill version 0.2.0.
 - **Sources:** the router offered one platform and the agent did not go on to the other platform the person uses.
 - **In another agent (Codex):** Tenjin was not used, discovery was skipped and no video was made.
 - **For the skill:** concepts before style, with boards; work through every approved platform; check at the brief what this agent can make, and say so.
+
+## Two finished films for that person, after the concept step was added
+
+- **What improved:** the pictures, by a wide margin.
+- **What failed:** both films assumed that the viewer knew what the agent had read. A stranger could not tell what the piece was, or what the person had made from what they had attended.
+- **For the skill:** state the premise in the opening, make the first frame a cover, review as someone who read none of the sources, and do not answer confusion with more captions. When the person likes a result and wants small changes, change only those.

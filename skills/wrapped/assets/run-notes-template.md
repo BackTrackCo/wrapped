@@ -9,6 +9,7 @@ Keep private material out: no names, handles, employers, places or photographs. 
 - **Concepts explored:** <one line each: the idea, not the style>
 - **Accepted or rejected, and why:** <for each concept and board; quote the person's reason if they gave one>
 - **What made the final piece work:** <specific: a composition, a line of their own words, a transition>
+- **What a stranger understood:** <shown without context, what did someone say it was about?>
 - **What failed on the way:** <rejected frames, weak scenes, tool problems; what the reviewer found>
 - **Manual intervention:** <how often the person had to correct or redirect, and about what>
 - **Did they want to share it?** <posted it / would post after changes / kept it private / did not like it; ask them, do not guess>

@@ -125,6 +125,10 @@ Put the finished work in `wrapped/final/`. In your message, say plainly: what yo
 
 Fill in `wrapped/run-notes.md` from `assets/run-notes-template.md`, and add the person's reaction when it comes. It holds lessons and no personal content, and it stays with them unless they choose to share it.
 
+### Changes to a finished piece
+
+When the person likes the result and asks for a change, make that change and keep the rest. Read `direction.md` and the storyboard first, also when the piece comes from an earlier session. Keep the concept, the look, the music and the timing. Redo only the scenes the change touches, then render and check those scenes and the first frame again. Do not restart the concepts or the boards. If the change would break the concept, say so and let them decide. Note it under "Approved changes" in the storyboard.
+
 ## Bundled files
 
 Paths are relative to the folder that holds this file. Use its full path when you run a script from the person's project folder.
@@ -151,4 +155,4 @@ Paths are relative to the folder that holds this file. Use its full path when yo
 
 The example shows one outcome and the reasoning behind it. Its interests, storyboard, palette, character, technique and soundtrack belong to one person. Do not reuse them.
 
-Skill version 0.3.0. Repository, issues and the learning process: https://github.com/BackTrackCo/wrapped
+Skill version 0.3.1. Repository, issues and the learning process: https://github.com/BackTrackCo/wrapped
