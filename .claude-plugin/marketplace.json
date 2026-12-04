@@ -1,0 +1,16 @@
+{
+  "name": "backtrack",
+  "description": "Skills from BackTrackCo.",
+  "owner": {
+    "name": "BackTrackCo",
+    "url": "https://github.com/BackTrackCo"
+  },
+  "plugins": [
+    {
+      "name": "wrapped",
+      "source": "./",
+      "description": "A personal creative studio for your Wrapped: a film, cards, a carousel or a poster about your year, in a look made for you.",
+      "category": "creative"
+    }
+  ]
+}

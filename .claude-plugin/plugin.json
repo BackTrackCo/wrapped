@@ -1,0 +1,14 @@
+{
+  "name": "wrapped",
+  "version": "0.1.0",
+  "description": "A personal creative studio for your Wrapped: your agent works out what your year was about and makes a film, cards, a carousel or a poster in a look made for you. Say \"surprise me\", be guided, or bring your own vision.",
+  "author": {
+    "name": "BackTrackCo",
+    "url": "https://github.com/BackTrackCo"
+  },
+  "homepage": "https://github.com/BackTrackCo/wrapped",
+  "repository": "https://github.com/BackTrackCo/wrapped",
+  "keywords": ["agent-skills", "claude-code", "codex", "wrapped", "year-in-review", "tenjin"],
+  "supportUrl": "https://github.com/BackTrackCo/wrapped/issues",
+  "privacyPolicyUrl": "https://github.com/BackTrackCo/wrapped#privacy"
+}
