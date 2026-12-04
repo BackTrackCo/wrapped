@@ -63,7 +63,7 @@ Write `wrapped/direction.md` once the direction is chosen. One page:
 - **Type.** One typeface or one hand for all words, and how large.
 - **Motion.** How things move in this world: boiling paint, stepped paper, slow camera, hard cuts.
 - **Transitions.** The one idea that connects scenes.
-- **Sound.** The music's instruments, tempo and mood, and the kind of sound effects.
+- **Sound.** The music's genre, instruments, tempo and energy, where that choice comes from in this person's taste, and the kind of sound effects, if any.
 - **Atmosphere.** Time of day, weather, season, the feeling in the air.
 - **What holds it together.** A recurring figure, object, shape or framing device, if the direction has one. Not every direction needs a character.
 - **Not this.** What to keep out.

@@ -29,6 +29,7 @@ Offer three, in the person's own terms. The mode sets how involved they are. It 
 | Who decides | You do: the story, the look, the format, the sound | They do, from options you prepare | They bring the vision; you build it and fill the gaps |
 | Story | You choose the strongest one | You offer 2 or 3 angles | They direct. You say plainly if the material does not support it |
 | Look | You research, test and choose | You show samples and references. They choose | From their description, references or moodboard |
+| Music | You choose it from their taste and say why | You play two short takes. They choose | From their description, their references or their own track |
 | Before making | A short list of what will be shown, so they can remove anything | The full storyboard, for approval | The full storyboard, for approval |
 | Before sharing | They see the finished work and can remove or change anything | Same | Same |
 
@@ -57,13 +58,14 @@ Do not run more than one round of written concepts. In the first real run, three
 
 ### 1. Brief
 
-Read the request first and take every answer it already contains. Then ask only for what is missing, in one short, natural message. Do not send a form. Put your few questions about the year (`references/sources.md`, "Ask the person") in the same message, so the person answers once and the next thing they get is something to look at. The things to know:
+A bare "make my Wrapped" is enough to start: you lead from there. Read the request first and take every answer it already contains. Then ask only for what is missing, in one short, natural message. Do not send a form. Put your few questions about the year (`references/sources.md`, "Ask the person") in the same message, so the person answers once and the next thing they get is something to look at. The things to know:
 
-- **How they want to work.** Surprise me, guided or custom. Ask this first, because it decides how much else you ask.
+- **How they want to work.** If they said, follow it. If they did not, walk them through: guided is the default. Do not make them pick a mode from a menu. Tell them once that they can say "surprise me" at any point and you will take the remaining decisions.
 - **Scope.** Their whole year, their presence on the internet, one platform, one project, or something of their own. Also the period. For a year that is not over, use 1 January to today.
-- **Sources.** What exists and what they approve: public accounts, files and exports, photographs, what they tell you now and, only with a clear yes, earlier conversations or agent memory.
+- **Sources.** What exists and what they approve: public accounts on any platform they use (X, Instagram, TikTok, LinkedIn, Reddit and others; ask which, do not assume), files and exports, photographs, what they tell you now and, only with a clear yes, earlier conversations or agent memory.
 - **Audience and place.** Who it is for and where it will be posted. This sets the format, the aspect ratio and how private it must be. Some platforms have two shapes: on Instagram a Reel is 9:16 and a feed post or carousel is 4:5. If they name only the platform, ask which, or choose and say which.
-- **Direction.** Any look, artist, film, music or mood they already have in mind, and any reference images.
+- **Direction.** Any look, artist, film or mood they already have in mind, and any reference images.
+- **Music.** What they listen to, or how they want it to sound. The soundtrack is chosen for them like the look is.
 - **Tone and mood.**
 - **Them in the pictures.** Whether they appear, and how: not at all, a simple figure, or drawn from a description or a photograph they give. Without an answer, show no likeness: keep any figure small, simple or seen from behind.
 - **Output.** Cards, a carousel, an animated film, a poster, or something custom.
@@ -85,7 +87,7 @@ Read `references/story.md`. This is editorial work: choosing, and mostly leaving
 
 ### 4. Direction
 
-Read `references/art-direction.md`. Derive the direction from the person and the story: their taste, their references, the mood of the year. Research real visual work when it helps. The direction covers more than the look: composition, type, how things move, the music and the atmosphere. Write it in `wrapped/direction.md`, and make sample images, because a direction is not settled until someone has seen it. Samples are usually the first paid calls: before the first one, read `references/tools.md`, run its setup check and start `wrapped/costs.md`.
+Read `references/art-direction.md`. Derive the direction from the person and the story: their taste, their references, the mood of the year. Research real visual work when it helps. The direction covers more than the look: composition, type, how things move, the music and the atmosphere. Each of these is decided for this person. None has a house default. Write it in `wrapped/direction.md`, and make sample images, because a direction is not settled until someone has seen it. Samples are usually the first paid calls: before the first one, read `references/tools.md`, run its setup check and start `wrapped/costs.md`.
 
 ### 5. Plan
 
@@ -122,9 +124,8 @@ Paths are relative to the folder that holds this file. Use its full path when yo
 | `references/making.md` | Designing scenes, choosing methods, motion, words, sound, formats |
 | `references/tools.md` | Finding and choosing tools and models, budget, cost log |
 | `references/review.md` | Reviewing real output, independent reviewers, what to fix |
-| `references/remotion.md` | The bundled Remotion starter, for when code animation is the right method |
+| `references/remotion.md` | Notes for animating in code with Remotion, when that is the right method |
 | `assets/storyboard-template.md` | The plan and approval document |
-| `assets/remotion-starter/` | A Remotion project with motion helpers |
 | `scripts/cut_layers.py` | Cut a generated sheet into transparent layers |
 | `scripts/palette.py` | Take a palette from reference images or photographs |
 | `scripts/video_frames.py` | Contact sheet and audio check of a rendered film |

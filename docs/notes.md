@@ -9,7 +9,7 @@ Details for people who want them. The [README](../README.md) is enough to make a
 | `skills/wrapped/SKILL.md` | The skill: how the agent runs the work |
 | `skills/wrapped/references/` | Guides the agent reads when it needs them: sources, story, art direction, making, tools, review, Remotion |
 | `skills/wrapped/scripts/` | Small helpers: cut layers, take a palette, check a rendered film, make a board, log costs |
-| `skills/wrapped/assets/` | The storyboard template and a Remotion starter project |
+| `skills/wrapped/assets/` | The storyboard template |
 | `skills/wrapped/examples/my-2026/` | One finished Wrapped, with what was tried and what was learned |
 
 ## Other ways to install

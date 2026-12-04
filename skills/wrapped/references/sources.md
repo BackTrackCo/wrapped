@@ -6,7 +6,7 @@ Sources are places to look. None of them must appear in the output. Read only th
 
 | Source | Good for | Weak at |
 |---|---|---|
-| Public posts (X, LinkedIn, Reddit, TikTok) | What they thought about in public, when, and in their own words | Life outside work. Many people post only about their job |
+| Public posts and videos (X, Instagram, TikTok, LinkedIn, Reddit, others) | What they thought about in public, when, and in their own words | Life outside work. Many people post only about their job |
 | Replies | How they talk, and what they care enough about to answer | They name other people. Leave the other person out |
 | Reposts | What they found interesting enough to pass on | They are not the person's own words. Never quote a repost as theirs |
 | Their photographs (Instagram, a folder they give you) | Real places, real light, a real palette | They say little without a caption. Do not guess what a day meant |
@@ -17,11 +17,14 @@ Sources are places to look. None of them must appear in the output. Read only th
 
 ## Getting public posts
 
-With Tenjin installed, use its data tools (`references/tools.md` explains how to find and run them). Ask for:
+Ask which platforms the person uses. Do not assume the two most common ones. With Tenjin installed, use its data tools (`references/tools.md` explains how to find and run them, and what exists changes, so browse for each platform):
 
-- The person's own posts for the period, by handle. Page until the period is covered.
-- Their recent Instagram posts by handle. The result has links to the photographs: download them at once, because the links expire.
-- Their LinkedIn posts by profile URL, if they post there.
+- **X.** Their own posts for the period, by handle. Page until the period is covered.
+- **Instagram.** Posts and reels by handle. The result has links to the photographs: download them at once, because the links expire. A reel's spoken words can be read as a transcript.
+- **TikTok.** Their videos by handle: captions, dates, hashtags and the sounds they used. The sounds say something about their taste in music.
+- **LinkedIn.** Their posts by profile URL. It is mostly work: good for what changed, and it names employers, which stay out by default.
+- **Reddit.** Search and thread tools. Ask for their username or links to their threads. The communities they post in often show interests they keep off other platforms.
+- **Anything else** (video, music, films, books, running, code, other networks). Browse for a tool. If there is none, ask for an export, links or screenshots.
 
 Without a data tool, ask the person for a data export, links, screenshots or pasted text. Do not scrape sites with your own scripts and do not ask for a password.
 

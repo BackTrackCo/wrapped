@@ -31,7 +31,7 @@ For each scene, write one line: what must the viewer see and feel here? Then pic
 
 To assemble a film, use what fits the methods you chose:
 
-- **Remotion** when you need code animation, exact timing, layered parts or set type. A starter is bundled (`references/remotion.md`). It is one option, not a requirement.
+- **Remotion** when you need code animation, exact timing, layered parts or set type. Notes are in `references/remotion.md`. It is one option, not a requirement, and no project is bundled: write the motion this piece needs.
 - **ffmpeg** when the film is generated clips or photographs cut together with music. It is often all a cinematic diary needs.
 - **HTML and CSS rendered to images** for cards, carousels and typographic work.
 - Any other editor or renderer the session has, if it serves the direction better.
@@ -98,9 +98,13 @@ Use effects only where they serve the direction. Remove any effect that is there
 
 ## 5. Music and sound
 
-The sound is part of the direction, chosen for the person like everything else.
+The sound is chosen for this person like the pictures are. Soft piano over warm pads is the sound of a default: it fits nobody in particular. Use it only when it is truly theirs.
 
-- **Music.** One original piece, unless the direction calls for more. Describe instruments, tempo, mood and the structure by second. Take cues from what the person listens to, without copying a named artist or song. Do not use copyrighted music.
+- **Where it comes from.** What they listen to, the genres, artists or songs they named, the sounds in their own videos, the mood of the year and the look of the piece. If you know nothing about their taste in music, ask one question in the brief. In "surprise me", infer it from everything else and say what you chose and why.
+- **Their description wins.** If they describe the music or name references, follow that. From a named artist or song take the qualities (genre, era, tempo, instruments, energy, production). Never ask a tool for the artist or the song by name.
+- **Their own track.** They can give you a file they have the right to use. Cut the film to it.
+- **Let them hear it.** When they are choosing, make two short takes in clearly different directions and let them pick. That costs little next to a film cut to the wrong mood.
+- **Music.** Usually one original piece, more if the direction calls for it. Describe genre, instruments, tempo, energy and the structure by second. Do not use copyrighted music.
 - **Length.** Music tools return their own length. Find where the piece ends or resolves and set the film length to that point, with a short fade. You can find it without hearing: `ffmpeg -i music.mp3 -af silencedetect=noise=-35dB:d=0.4 -f null -` lists the quiet moments.
 - **Sound design.** A few sounds that belong to the world of the piece, placed on the actions, low under the music. Silence is also a choice.
 - You cannot hear the result. Measure levels (`scripts/video_frames.py` prints them), say so, and ask the person to listen.
