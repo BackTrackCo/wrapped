@@ -109,4 +109,5 @@ These are the reasons the skill's instructions differ from what this example did
 7. **Sound was never heard by the agent.** Levels were measured and cues were placed by frame. The person has to listen.
 8. **Research real references before proposing a look.** The directions in rounds 3 and 4 came from the agent's own ideas. Looking at real illustration, design and film first would have given better options sooner.
 9. **Get an independent review of the real output.** Only the maker reviewed the film, and only for technical faults. A reviewer who had not built it would have named the "objects on a background" problem before delivery.
-10. **Log every paid call from the first one.** The cost log began at the visual stage and missed the data and text calls until a later check.
+10. **Explore different concepts, not different renderings.** Round 3 showed one idea in three styles, and nothing in this run compared two real ways to tell the year. Develop concepts independently, have someone outside the making review them, and show them as boards (`references/concepts.md`).
+11. **Log every paid call from the first one.** The cost log began at the visual stage and missed the data and text calls until a later check.

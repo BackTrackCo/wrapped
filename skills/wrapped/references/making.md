@@ -23,7 +23,7 @@ For each scene, write one line: what must the viewer see and feel here? Then pic
 | Layered illustration | A scene where chosen parts move by themselves, exactly as planned | Parts must sit in the scene: matching light, contact shadows, overlap |
 | Image animated into video by a model | Life inside a picture: water, light, cloth, breath, a slow camera move | Morphing faces, hands and text. Short clips. Check every clip |
 | Video generated from text | A shot with real camera movement or action that a still cannot give | Cost, drift from the look. Give the style paragraph and check against the stills |
-| Their own photographs and footage | Truth. Nothing generated can replace a real moment | Readable private detail. Photographs from outside the period |
+| Their own photographs, artwork and footage | Truth. Nothing generated can replace a real moment or a thing they made | Readable private detail. Photographs from outside the period |
 | Video editing | Cutting clips, photographs and music into a diary or journal | Rhythm. Cut on the music |
 | Animation in code | Exact timing, text, paths, patterns, masks, anything procedural | It makes cut-outs on flat grounds easy, and that look can take over. See section 2 |
 | Typography | Pieces where the words are the picture | Needs real type choices, scale contrast and rhythm |
@@ -38,6 +38,8 @@ To assemble a film, use what fits the methods you chose:
 
 Find out what this session can do before you plan around a method (`references/tools.md`). If the direction needs a capability you do not have, say so and offer the nearest honest alternative.
 
+**Real before generated.** When the person has a photograph, a drawing or a clip of the real moment, use it. Generated pictures go around real material: they set a mood, connect two moments or show what no camera saw. They do not recreate a memory that exists, and they are never shown as a record of something.
+
 ## 2. Design scenes, not arrangements of assets
 
 The main weakness of the bundled example: several of its scenes are separate illustrated objects placed on a plain background. They move well, but they are not places. That happened because the method was chosen first, and code animation makes cut-outs on a flat ground easy.
@@ -49,13 +51,17 @@ For an illustrated or cinematic direction, design each scene as a complete world
 - **Light and atmosphere.** A time of day, a weather, haze, dust, steam, the colour of the air.
 - **A composed frame.** One clear subject, a path for the eye, a calm area if words are needed.
 - **Characters that inhabit it.** They stand on something, are lit by the scene's light, are overlapped by things in front of them, and are doing something.
-- **Variety inside one identity.** Change the framing from scene to scene: wide, close, from above, through a doorway. Keep the palette, the mark and the type constant.
+- **Variety inside one work.** Change the framing from scene to scene: wide, close, from above, through a doorway. What stays constant is what the direction sheet names under "Continuity". That can be a palette and a mark, and it can also be only a motif or a rhythm.
 
 Ways to tell more with the picture itself:
 
 - **Visual metaphor.** A year of learning can be a climb. A change of direction can be a road, a door, a tide.
 - **The environment changes.** Light moves from morning to evening across the film. A room fills up. A season turns.
-- **Transformation.** One thing becomes another: a thread becomes a road, a page becomes a window.
+- **Transformation.** One thing becomes another: a thread becomes a road, a page becomes a window, a decorative fabric becomes waves, reflections become party lights, a drawing becomes the real photograph it was drawn from.
+- **A change of perspective or atmosphere.** The same place from above, at night, in another season.
+- **A recurring motif.** One object or shape from their year that returns, changed each time.
+
+These are ways to tell a story in pictures. None is required, and one that has no reason in the story is decoration.
 
 A workable way to build such a scene when parts must move:
 
@@ -64,7 +70,7 @@ A workable way to build such a scene when parts must move:
 - **Front layer.** A foreground piece that passes in front of the action gives depth for little work.
 - Or animate the whole plate with an image-to-video model and set words and exact elements over it.
 
-**This does not apply to every Wrapped.** A typographic piece, a scrapbook, a collage or a set of museum labels has its own grammar: scale, rhythm, cropping, the cut. Flat can be right when flat is the direction. The failure is flatness by accident.
+**This does not apply to every Wrapped.** A typographic piece, a photographic diary, a graphic poster, a scrapbook or a collage has its own grammar: scale, rhythm, cropping, the cut. Flat can be right when flat is the direction. The failure is flatness by accident.
 
 ## 3. Motion and transitions
 
@@ -90,7 +96,7 @@ Use effects only where they serve the direction. Remove any effect that is there
 
 ## 4. Words and exact things
 
-- Use one typeface or one hand for all words. A generated lettering sheet cut into lines (`scripts/cut_layers.py --lines N`) gives hand-made lettering that matches across scenes.
+- Set the words as the direction sheet says. If the direction is hand-made lettering, one way to keep it matching across scenes is a generated lettering sheet cut into lines (`scripts/cut_layers.py <sheet> <out> --names a,b,c --lines 3`).
 - Never trust a generator with a count, a sequence, a date or a name. Set it in code or check every take against the source.
 - Keep words inside the safe area of the platform. For a 9:16 film, stay clear of the top 12%, the bottom 18% and 6% at the sides.
 - Hold each line long enough to read twice.
@@ -103,7 +109,7 @@ The sound is chosen for this person like the pictures are. Soft piano over warm 
 - **Where it comes from.** What they listen to, the genres, artists or songs they named, the sounds in their own videos, the mood of the year and the look of the piece. If you know nothing about their taste in music, ask one question in the brief. In "surprise me", infer it from everything else and say what you chose and why.
 - **Their description wins.** If they describe the music or name references, follow that. From a named artist or song take the qualities (genre, era, tempo, instruments, energy, production). Never ask a tool for the artist or the song by name.
 - **Their own track.** They can give you a file they have the right to use. Cut the film to it.
-- **Let them hear it.** When they are choosing, make two short takes in clearly different directions and let them pick. That costs little next to a film cut to the wrong mood.
+- **Let them hear it.** When they are choosing, make two short takes in clearly different directions and send them with the storyboard, so the plan and the music are approved in one stop. That costs little next to a film cut to the wrong mood.
 - **Music.** Usually one original piece, more if the direction calls for it. Describe genre, instruments, tempo, energy and the structure by second. Do not use copyrighted music.
 - **Length.** Music tools return their own length. Find where the piece ends or resolves and set the film length to that point, with a short fade. You can find it without hearing: `ffmpeg -i music.mp3 -af silencedetect=noise=-35dB:d=0.4 -f null -` lists the quiet moments.
 - **Sound design.** A few sounds that belong to the world of the piece, placed on the actions, low under the music. Silence is also a choice.
@@ -111,15 +117,15 @@ The sound is chosen for this person like the pictures are. Soft piano over warm 
 
 ## 6. Order of work
 
-1. Check the tools (`references/tools.md`, "Setup check").
-2. Fix the direction sheet and the style paragraph.
-3. Make the pictures. Look at each one before you build on it.
-4. Make the parts that move, or the clips.
-5. Set the words.
-6. Assemble.
-7. Add music, set the final length to it, then place sounds.
-8. Render, review the real output (`references/review.md`), fix, render again.
-9. Make the stills: cards, carousel, poster.
+The direction sheet, the style paragraph and the approved plan exist before this starts. For a film:
+
+1. Make the pictures, or choose the photographs. Look at each one before you build on it.
+2. Make the music. Its length and its phrases set the film's length and where the cuts fall.
+3. Make the parts that move, or the clips.
+4. Set the words.
+5. Assemble to the music, then place sounds.
+6. Render, review the real output (`references/review.md`), fix, render again.
+7. Make the stills: cards, carousel, poster.
 
 A retake costs cents. A wrong image found after assembly costs an hour. Retake early.
 

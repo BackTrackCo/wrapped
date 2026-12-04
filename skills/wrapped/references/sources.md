@@ -17,7 +17,7 @@ Sources are places to look. None of them must appear in the output. Read only th
 
 ## Getting public posts
 
-Ask which platforms the person uses. Do not assume the two most common ones. With Tenjin installed, use its data tools (`references/tools.md` explains how to find and run them, and what exists changes, so browse for each platform):
+Ask which platforms the person uses. Do not assume the two most common ones. Write the approved list in `wrapped/brief.md`, then work through all of it. A tool offer that appears by itself for one platform does not finish this step: fetch each platform on the list, and record in `data/facts.md` which ones you read and which gave nothing or could not be read. With Tenjin installed, use its data tools (`references/tools.md` explains how to find and run them, and what exists changes, so browse for each platform):
 
 - **X.** Their own posts for the period, by handle. Page until the period is covered.
 - **Instagram.** Posts and reels by handle. The result has links to the photographs: download them at once, because the links expire. A reel's spoken words can be read as a transcript.

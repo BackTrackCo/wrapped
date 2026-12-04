@@ -1,6 +1,8 @@
 # Review
 
-Review the real thing: the generated images, the rendered film, the exported cards. Prompts, code and your own description of a scene tell you what you meant, not what is on screen.
+Review the real thing: the boards, the generated images, the rendered film, the exported cards. Prompts, code and your own description of a scene tell you what you meant, not what is on screen.
+
+An image that matches its prompt has passed nothing. The question is whether the prompt, and the idea behind it, was worth making. Ask it at the concept boards (`references/concepts.md`), where a change is cheap, and again at the finished work.
 
 ## 1. Look at the output
 
@@ -29,38 +31,48 @@ Use a smaller `--every` for a fast film. Open `wrapped/check/contact.jpg`. Revie
 - **Audio.** The file has an audio track and the measured level is sensible. You cannot hear it. Say so.
 - **File.** Size, length and aspect ratio fit the platform.
 
-## 3. Editorial and artistic check
+## 3. Creative check
 
-Look at the contact sheet before you reread your plan, so you see it as a stranger would. Then answer honestly:
+Look at the contact sheet or the board before you reread your plan, so you see it as a stranger would. Then answer honestly:
 
-- **Personal.** Could this be about anyone? Which frame could only be about this person?
-- **Compelling to look at.** Would you stop scrolling for the first frame? Is any scene just filling time?
-- **Tasteful.** Is anything loud, cute or clever for its own sake?
-- **Felt.** Is there a moment that lands? Where?
-- **Worth sharing.** Would this person be proud to post it, or only polite about it?
+- **Stop.** Would someone stop scrolling for the first frame?
+- **Premise.** Would a stranger know what this piece is and how it works by the second scene? You know the context. They do not.
+- **Share.** Would this person want to post it, or only be polite about it?
+- **Personal.** Does it show something distinctive about them? Which frame could only be about this person? Could the whole piece be about anyone?
+- **Composition.** Is each frame good to look at by itself, or only correct?
+- **One work.** Does it feel like one considered piece, or like a set of generated assets?
+- **Against the references.** Put a frame beside the work you studied. What does that work do that this does not?
+- **Words.** Is each caption necessary, natural and interesting? Is any of it advertising or motivational voice?
+- **Weakest element.** Name it. There always is one.
+- **Remove.** Would it be better without a scene, a line, an effect or a sound?
 
 Look for these in particular:
 
 | Problem | Signs |
 |---|---|
+| A style in place of a concept | It looks good and says nothing about the year. The options differed only in rendering |
 | Generic AI look | Glossy, centred, symmetrical, the same pretty face, detail everywhere, no decision about light |
 | Assets, not scenes | Objects floating on a flat ground, no place, no depth, nothing overlapping |
-| Repetitive composition | Every frame built the same way: subject in the middle, words on top |
+| Repetition taken for consistency | Every scene with the same layout, framing, type position and entrance. One work needs a shared rule, not identical scenes |
 | Awkward captions | A line that explains the picture, sounds like a brand, or could be on anyone's Wrapped |
 | Meaningless statistics | A number that is there because it was available |
 | Unnecessary effects | An entrance, zoom or glow that the scene does not need. The same move in every scene |
 | Weak storytelling | Scenes in an order that could be shuffled. No change from start to end |
+| Flattened person | Everything quiet and tasteful for someone who is loud, funny or colourful |
+| Invented memory | A generated picture where a real photograph exists, or one shown as a record |
+| Small or lost elements | Text too small for a phone, markers that look like interface, a weak last frame held too long |
 | Drift | A scene that left the direction sheet: wrong palette, wrong mark, wrong type |
 
 ## 4. An independent view
 
-You made it, so you see what you intended. If other agents or models are available, ask for a view that is not yours. This is optional. The skill works without it, and no particular model is required.
+You made it, so you see what you intended. If other agents or models are available, ask one that took no part in the making to look at the finished work. The earlier review, of concepts and boards, is in `references/concepts.md`. No particular model is required, and the skill works without one.
 
 How to ask:
 
 - Give the reviewer **the actual files**: the images, the contact sheet, the film frames. Never only the prompts, the code or a description.
 - Give them the brief in the person's own words and nothing else. Do not explain your intentions, defend choices or define what "good" means. Your framing carries your taste, and your taste is what needs checking.
-- Ask an open question first ("What works and what does not? Would this person want to post it?"), then the list in section 3.
+- Give them the references the work learned from, as links or images, so they can compare.
+- Ask an open question first ("What is this about? What works and what does not? Would this person want to post it?"), then the list in section 3.
 - Ask for the weakest scene by name. A reviewer who must pick one finds one.
 
 Where it helps, split the work across agents: one develops the story, one proposes directions, one produces, one criticises. An agent that did not write the story will challenge it. Keep one of them out of the making entirely, to judge the result cold.
@@ -71,9 +83,10 @@ Without any other agent, do a cold read: leave the plan closed, look at the outp
 
 ## 5. Act on it
 
+- **Find the level of the problem.** A weak or confusing scene can fail at five levels: the premise, what was selected, the composition, how the picture tells it, or the words. Fix it at the level where it fails. Another take of the same image does not repair a weak concept, and a new caption does not repair a confusing picture. A caption is the last fix to try, not the first. If the concept itself is the problem: in "surprise me" you change it, and in guided and custom work, where the person chose it, you tell them and they decide.
 - **Fix the weak scenes.** Retake the image, recompose, change the method, or cut the scene. A cut scene is often the best fix.
 - **Do not average opinions.** Take a note when it points at something real that you can now see yourself.
-- **The person's own choices stand.** A reviewer may question them. It may not remove something the person asked for. Report the note to the person and let them decide.
+- **The person's own choices stand.** Your judgment and a reviewer's help the person get what they asked for. They do not override a stated preference or remove something the person asked for. Report the note to the person and let them decide.
 - **Keep the humour.** In a piece meant to be funny, cut what is cringe or sensitive. Do not flatten a joke into a correct sentence.
 - **Stop after two rounds.** Then show the person, with the weaknesses you know about stated plainly. Their reaction is worth more than a third round of your own.
 

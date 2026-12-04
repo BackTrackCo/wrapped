@@ -6,7 +6,8 @@ Status: <waiting for approval / approved on <date> / working plan (surprise me)>
 
 **For:** <who will see it and where it will be posted>
 **Format:** <what will be made, its size and length>
-**Direction:** <the look, motion and sound in two or three lines; link to direction.md and the chosen sample>
+**Concept:** <the idea in one sentence, and why this person would share it>
+**Direction:** <the look, motion and sound in two or three lines; link to direction.md and the chosen board>
 **Tone:** <in their words>
 **Way of working:** <surprise me / guided / custom, and any decisions they kept or handed over>
 

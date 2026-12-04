@@ -43,7 +43,7 @@ In your agent, say:
 Make my 2026 Wrapped.
 ```
 
-The agent walks you through it. It asks which accounts it can read (X, Instagram, TikTok, LinkedIn, Reddit, or none) and a few things about your year. Then it shows you story ideas, sample looks and music to choose from.
+The agent walks you through it. It asks which accounts it can read (X, Instagram, TikTok, LinkedIn, Reddit, or none) and a few things about your year. Then it shows you a few different concepts for your Wrapped, each as a small board of pictures, and lets you choose.
 
 - **Want less steering?** Say "surprise me" and it makes the choices.
 - **Already know what you want?** Describe it, or share a moodboard or a favourite song, and it builds that.
@@ -64,7 +64,7 @@ Nothing is fixed: the story, look, motion and music are chosen for you. You can 
 
 - **Scope:** your whole year, your online life, one platform or one project.
 - **Sources:** public accounts, files and photos you share, or only what you tell it.
-- **Look, mood and music:** describe them, share references or pick from samples.
+- **Concept, look and music:** describe them, share references or pick from the boards.
 - **Output:** a film, cards, a carousel or a poster, and where you'll post it.
 - **In and out:** what must appear and what must not.
 
@@ -76,6 +76,7 @@ The skill runs in your agent, on your machine, and reads only the sources you ap
 
 - Listen to the film once before you post. The agent places the sound but can't hear it.
 - Want square or 4:5 cards? Say so at the start.
+- Tenjin is set up for each agent. If you use Codex, run `tenjin install` and pick Codex, so the agent can make pictures, video and music there too.
 - The agent checks for what it needs (Python, ffmpeg and, for films animated in code, Node.js) and tells you if something is missing.
 
 More detail is in [docs/notes.md](docs/notes.md).

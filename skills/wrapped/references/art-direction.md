@@ -1,71 +1,52 @@
 # Art direction
 
-The direction is made for this person. It is not picked from a list and it is not the look of the bundled example. It covers everything the viewer senses: the pictures, the type, how things move, the sound and the atmosphere.
+Art direction gives the chosen concept its exact form: the pictures, the type, how things move, the sound and the atmosphere. It serves a concept and does not replace one. This file is used twice: its research section during the concept step, for each concept before its board, and the rest after one concept is chosen.
 
 ## Where a direction comes from
 
-Start from the person and the story, not from what is easy to produce.
+Start from the person and the concept, not from what is easy to produce.
 
-- **Their taste.** What they wear, watch, read and listen to. Artists, films or designers they named. The fonts and colours of their own site. The palette of their own photographs (`scripts/palette.py`).
-- **The story's mood.** A restless year and a quiet year need different pictures.
+- **Their taste.** What they wear, watch, read and listen to. Artists, films or designers they named. Their own site, their drawings, the way they frame a photograph.
+- **Their photographs are one clue.** A palette taken from them (`scripts/palette.py`) shows what they are drawn to. It is not a complete direction. Do not build a whole identity from the dominant colours of a camera roll.
+- **The concept's feeling.** A restless year and a quiet year need different pictures.
 - **Where it will be seen.** A feed post seen for two seconds and a film watched with sound on are different jobs.
-- **What they said they want**, in their words.
+- **What they said they want**, in their words. Their stated taste wins over yours.
 
-## Research real work
+## Research: study real work
 
-Do this when it helps, and it usually does. If you have web search or a browser, look at actual work before you propose anything: illustration, graphic design, photography, film and title sequences, animation, typography, colour theory, art movements. Look for work that shares something with this person's taste or this story's mood.
+Look at actual creative work before you fix a look. `references/visual-reference-library.md` is the place to start: graphic and editorial design, photography, illustration, title sequences and motion.
 
-- Collect a small set, with links, in `wrapped/refs/research.md`. For each one, write what you would take from it: a palette, a way of composing, a texture, a rhythm of cuts, a way of setting type.
-- In guided mode, show the person the references with the links. People choose better from real examples than from adjectives.
-- Take qualities, not content. Do not copy a living artist's work or a named character, and do not use an artist's name in a prompt as a shortcut. Describe what you see.
+1. **Select.** For each concept, pick two to four references that solve different problems for it: for example the hierarchy of a cover, how a photograph is composed, how one scene becomes the next, a texture. Then search for references specific to this person: the work of the artists and films they named, the field they work in, the visual culture of the place and tradition they come from.
+2. **Inspect.** Open the work and look at the images, the pages or the video frames. A title or a written description is not a look. If you cannot open images or video in this session, say so in `refs/research.md`. Do not claim that you studied something you only read about.
+3. **Record** in `wrapped/refs/research.md`, for each reference: the link, the specific frame or page, the design choice you can see, why it works, and how the principle behind it could become a new composition here. Look at composition, hierarchy, type, colour relationships, light, texture, how the story is told in pictures, pacing and motion.
+4. **Apply the principle in an original way.** Do not copy a layout, a character, a signature style or a brand. Do not use an artist's or a brand's name in a prompt: describe what you see. A brand name in a prompt invites its logo.
 
-Without web access, work from what you know and say so.
+In guided mode, show the person the references with their links. People choose better from real examples than from adjectives.
 
-## Kinds of direction
+## When the person brings the direction
 
-These are examples to widen the search. They are not templates, and the right answer is often something else:
-
-- an immersive illustrated world
-- a cinematic diary
-- a photographic journal
-- a fashion editorial
-- a nostalgic scrapbook
-- anime-inspired animation
-- stop motion with clay, felt or paper
-- experimental graphic design or pure typography
-- surrealism
-- a field guide, a map, a museum label, a zine, a board game, a record sleeve
-
-When you offer options, make them differ in kind: in medium, in feeling and in how the story is told. Three renderings of one concept are not a choice. That mistake cost a full round in the first run. If the person rejects every sample, find out whether the look or the idea is wrong before you make more.
-
-## The three ways in
-
-**They chose "surprise me".** Do the research, make test images in two or three directions for yourself, compare them honestly at phone size, and choose. Say in two lines what you chose and why it fits them.
-
-**Guided.** Make one true scene from their year in two or three directions and show them side by side (`scripts/montage.py`), with the references behind each. Let them choose, mix or ask for something else.
-
-**Custom.** They describe it or give references: images, a moodboard, favourite artworks, films, music.
-
-- If they name a publisher, a series, a tradition or an artist and give no images, treat it as a description. Look at real examples, then put the qualities in the prompt and never the name. A brand name in a prompt invites its logo.
-- For a description, write it back as a direction sheet and make one or two samples. Use their words for colour and mood. Do not swap in a nearby style that is easier to produce.
-- For images, put them in `wrapped/refs/` and read each one. Tell the person in a few lines what you take from them: palette (`scripts/palette.py wrapped/refs/*`), mark and texture, shape and space, composition, mood.
-- For films and music, name what you take: the pace of the cutting, the framing, the colour grade, the instruments, the tempo.
+- **A name with no images** (a publisher, a series, a tradition, an artist): treat it as a description. Look at real examples, then put the qualities in the prompt and never the name.
+- **A description:** fill in the concept worksheet for it and make one board (`references/concepts.md`, "Who chooses"). Use their words for colour and mood. Do not swap in a nearby style that is easier to produce.
+- **Images or a moodboard:** put them in `wrapped/refs/` and look at each one. Tell the person in a few lines what you take from them: palette, mark and texture, shape and space, composition, mood.
+- **Films and music:** name what you take: the pace of the cutting, the framing, the colour grade, the instruments, the tempo.
 - Some tools take a reference image as input. Send one only if the person agrees to it going to that service.
 
-Approval of a sample is approval of the look. It is not approval of the content.
+Approval of a board is approval of the concept and the look. It is not approval of the content: that is the storyboard or the short list.
 
 ## The direction sheet
 
-Write `wrapped/direction.md` once the direction is chosen. One page:
+Write `wrapped/direction.md` for the chosen concept. One page:
 
+- **Concept.** The idea in one sentence, and the feeling at the start and at the end.
 - **Look.** Medium, texture, light, palette by name.
-- **Composition.** How frames are built: deep or flat, crowded or spare, where the subject sits, how much the framing changes from scene to scene.
-- **Type.** One typeface or one hand for all words, and how large.
-- **Motion.** How things move in this world: boiling paint, stepped paper, slow camera, hard cuts.
-- **Transitions.** The one idea that connects scenes.
+- **Composition.** How frames are built: deep or flat, crowded or spare, where the subject sits, how the framing changes from scene to scene.
+- **Type.** The typeface or hand, how large, and its role. One family or several, as the concept needs.
+- **Photographs and real material.** Which real images carry the piece, and how generated pictures sit beside them.
+- **Motion.** How things move in this world: boiling paint, stepped paper, a slow camera, hard cuts.
+- **Transitions.** The idea that connects scenes.
 - **Sound.** The music's genre, instruments, tempo and energy, where that choice comes from in this person's taste, and the kind of sound effects, if any.
 - **Atmosphere.** Time of day, weather, season, the feeling in the air.
-- **What holds it together.** A recurring figure, object, shape or framing device, if the direction has one. Not every direction needs a character.
+- **Continuity.** What makes it one work: a visual rule, a motif, a rhythm, a palette family, a framing device, a figure. Continuity is not repetition. The same layout in every scene is repetition. Not every direction needs a recurring character, one typeface or one palette.
 - **Not this.** What to keep out.
 
 Then write the **style paragraph**: a few sentences that fix the look, used in every image prompt. It is the main reason separate images look like one work. It states the medium and texture, the shape language, the light, the palette, what to avoid for this look, and the recurring figure or motif if there is one.
@@ -73,18 +54,19 @@ Then write the **style paragraph**: a few sentences that fix the look, used in e
 Keep the setting and the background out of it, because they change by prompt. A complete scene names its own place. A sheet of parts to cut out asks for a plain flat ground with no texture. A scene made without a part that will move by itself says so ("no <figure>").
 
 ```text
-<Medium and its texture>, <shape language>, <light>, no <things to avoid>.
-Palette: <colour>, <colour>, <colour>, <colour>, with <rare accent>.
-<Recurring figure or motif, in a simple description that can be repeated exactly>.
+<Medium or photographic treatment, and its texture>, <shape language>, <light>, no <things to avoid>.
+Palette: <colours by name, as many or as few as the look needs>.
+<A recurring figure or motif, if the direction has one, described so that it can be repeated exactly>.
 ```
 
-## Samples
+## Samples and boards
 
-- If the look depends on set type or a layout device (a band, a border, a grid), put it on the sample with Pillow or HTML. The person must judge the real thing.
-- Compare samples at phone size. If the subject or the words are not readable there, the composition is wrong.
+- If the look depends on set type or a layout device (a band, a border, a grid), put it on the frame with Pillow or HTML. The person must judge the real thing.
+- Compare at phone size. If the subject or the words are not readable there, the composition is wrong.
+- Put the frame beside the reference it learned from. If it is clearly weaker, find out why before you make more.
 - Test more than one model on the same prompt when the look is unusual. Models differ a lot by medium (`references/tools.md`).
 - Use cheap drafts to explore compositions. Use the best model you have for anything the person will judge the look by.
-- Throw away a sample that looks generic. Signs of a default AI image: glossy surfaces, symmetrical centred subjects, the same pretty face, detail everywhere and no place for the eye to rest.
+- Throw away a frame that looks generic. Signs of a default AI image: glossy surfaces, symmetrical centred subjects, the same pretty face, detail everywhere and no place for the eye to rest.
 
 ## What generators get wrong
 
@@ -93,3 +75,4 @@ Palette: <colour>, <colour>, <colour>, <colour>, with <rare accent>.
 - **Empty or crowded areas.** Say where the subject sits and where the calm area for words is.
 - **Sizes.** Many tools return their own size. Check before you plan a layout.
 - **Consistency.** The same character on two calls will differ a little. One sheet with several poses keeps it closer.
+- **Drift in motion.** An image-to-video model can smooth a textured picture into a cleaner one. Tell it what must not change, and compare the last frame with the first.

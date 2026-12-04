@@ -1,6 +1,6 @@
 # Story: editorial judgment
 
-This step is choosing. Most of what you gathered will not be used, and that is correct.
+This step is choosing. Most of what you gathered will not be used, and that is correct. It ends with a short list of what is worth showing and one line on what the year was about. `references/concepts.md` then turns that into different ways to tell it.
 
 ## What you are looking for
 
@@ -15,10 +15,13 @@ Read the fact sheet and look for:
 - **Memorable moments.** A day, a trip, a first time.
 - **Unusual combinations.** Two interests that do not normally sit together. These are often what makes a person recognisable.
 - **Wants.** Things they imagine making or doing. Show them as plans, not as results.
+- **Their own language.** A caption, a phrase they repeat, a name they gave to a period of their life. These are often better titles and better ideas than anything you can invent.
 
 ## The test
 
 For every scene and every detail: would this person tell a friend about it, and is it here because it is interesting or because the data exists? Drop what fails.
+
+"Not interesting enough" is a complete reason to leave something out. A fact can be true, verified and easy to draw, and still not belong. Nothing is included to cover a source, to fill a category or to use a picture that came out well.
 
 Then try to say in one line what the piece is about. If you cannot, you have a list, not a story.
 
@@ -36,22 +39,23 @@ Nothing about the shape is fixed. Let the content decide:
 - **What is only a detail.** A strong small thing can be an object in another scene. Not everything needs its own scene.
 - **How scenes connect.** Good transitions come from the content: the thing at the end of one scene turns into the first thing of the next.
 
-In guided mode, offer two or three angles that are different stories, not one story with different titles. Say in a line what each would show and what it would leave out.
+The shape is settled with the concept. Different concepts can order and group the same material in different ways (`references/concepts.md`).
 
 ## Words
 
 The pictures tell the story. Words name a scene or say the one thing a picture cannot.
 
 - Keep them few. One short line for a scene is normal, and a scene with no words is fine.
-- Write as the person would say it to a friend. Use their own phrases where you have them.
+- Write as the person would say it to a friend. Use their own phrases, captions and expressions where you have them, and keep their spelling and their case.
 - State, do not explain. If a line explains the picture, remove the line and fix the picture.
 - No line that could be on anybody's Wrapped.
+- No advertising voice and no motivational voice: no "the year you...", no "chapter", no "journey" unless it is their word. Do not make an ordinary thing sound profound.
 
 In the first run the person cut a second line that explained a scene: "let the illustrations communicate that naturally". Make that edit yourself first.
 
 ## Failures to avoid
 
-Each of these was made, shown to a real person and rejected.
+Each of these was made and then rejected, by the person or by a reviewer who saw the real output.
 
 | Failure | What it looked like | Why it failed |
 |---|---|---|
@@ -62,7 +66,8 @@ Each of these was made, shown to a real person and rejected.
 | Reach and low numbers | Views, likes, follower counts, a launch that got little response | Unkind and uninteresting. Leave reach out unless the person asks for it |
 | Ordinary made profound | A late-night posting habit written up as an identity | Posting late does not mean anything. Do not build meaning that is not there |
 | Self-congratulation | "The year you actually shipped it" | Praise in someone else's voice. It embarrasses the person who posts it |
-| One idea in three costumes | Three "options" that were the same concept in three rendering styles | The person could not choose, because the idea was the problem and not the style |
+| One idea in three costumes | Three "options" that were the same concept in three rendering styles. With another person: one decorated doorway as a miniature, a sketch and a photograph | The person could not choose, because the idea was the problem and not the style. None showed what made the year interesting |
+| Generic titles | "Things I like" over a scene full of specific things | A reviewer said the piece could be about anyone. The specific words were already in the material |
 | Too narrow a source | A Wrapped built only from posts on one platform | It showed the work and missed the person. The best material came from what they told us |
 | Claiming more than happened | A finished result shown for a hobby they had only read about | They had explored it, not done it. The fix was to show what really existed (there, a book), not the result |
 | Explaining line | A second sentence under the main line of a scene | The picture already said it |
@@ -81,8 +86,12 @@ Each of these was made, shown to a real person and rejected.
 
 There is no default tone. Take it from the brief and from how the person writes: their captions, their jokes, how they talk to you. Ask if you cannot tell. The tone changes the words and the pacing. It does not change the rules about truth and privacy.
 
+The failures above came from forcing things: jokes, labels, statistics. The fix is to stop forcing, not to make everything quiet. A Wrapped can be funny, absurd, colourful, loud, energetic, nostalgic or tender, when that is the person. A piece that is restrained for someone who is not restrained is as wrong as a forced joke.
+
 - **Understated.** Plain statement, warmth from the choice of detail.
-- **Playful.** The humour comes from a true, specific detail placed without comment.
+- **Playful or absurd.** The humour comes from a true, specific detail, or from their own joke.
+- **Exuberant.** Colour, scale and energy, for a person and a year that had them.
+- **Nostalgic.** Their real photographs and their own words do most of the work.
 - **Dry.** Shorter lines, flat statement.
 - **Sentimental.** When they ask. Use their own words where you can.
 - **Roast.** Only on request, only about things they chose to do, never about reach, looks or money.
